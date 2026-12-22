@@ -1,0 +1,63 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "Nurture Grass Schedule",
+                "description": "Gib eine Postleitzahl ein, um die verfügbaren Pflegeflächen zu finden.",
+                "data": {
+                    "postcode": "Postleitzahl"
+                }
+            },
+            "site": {
+                "title": "Fläche auswählen",
+                "description": "Wähle die Fläche aus, die du überwachen möchtest.",
+                "data": {
+                    "site_id": "Fläche"
+                }
+            }
+        },
+        "error": {
+            "no_sites": "Für diese Postleitzahl wurden keine Pflegeflächen gefunden.",
+            "cannot_connect": "Die Website mit den Pflegeterminen von Nurture ist nicht erreichbar.",
+            "invalid_postcode": "Gib eine britische Postleitzahl ein, zum Beispiel WF2 9ET. Leerzeichen sowie Groß- und Kleinschreibung spielen keine Rolle.",
+            "unknown": "Ein unerwarteter Fehler ist aufgetreten."
+        },
+        "abort": {
+            "already_configured": "Diese Fläche ist bereits eingerichtet."
+        }
+    },
+    "options": {
+        "step": {
+            "init": {
+                "title": "Einstellungen für Nurture Grass",
+                "description": "Lege fest, wie oft der Pflegeplan aktualisiert wird.",
+                "data": {
+                    "refresh_hours": "Aktualisierungsintervall",
+                    "notify_days": "Vorlaufzeit für Benachrichtigungen"
+                }
+            }
+        }
+    },
+    "issues": {
+        "no_activities_found": {
+            "title": "Keine Pflegearbeiten gefunden",
+            "description": "Nurture Grass Schedule hat für die ausgewählte Fläche keine Pflegearbeiten gefunden. Möglicherweise hat sich die Website geändert oder der Dienst ist vorübergehend gestört."
+        },
+        "website_unavailable": {
+            "title": "Nurture-Website nicht erreichbar",
+            "description": "Nurture Grass Schedule konnte keine Verbindung zur Nurture-Website herstellen. Das Problem ist meist vorübergehend. Die Integration versucht es automatisch erneut."
+        },
+        "date_parse_failed": {
+            "title": "Pflegetermin nicht lesbar",
+            "description": "Nurture Grass Schedule hat Pflegearbeiten gefunden, konnte aber mindestens einen Termin nicht lesen. Möglicherweise hat sich das Datumsformat auf der Nurture-Website geändert."
+        },
+        "site_not_found": {
+            "title": "Eingerichtete Fläche nicht gefunden",
+            "description": "Nurture Grass Schedule konnte die eingerichtete Fläche auf der Nurture-Website nicht finden. Möglicherweise wurde die Fläche umbenannt oder entfernt oder die gespeicherte Flächen-ID ist nicht mehr gültig."
+        },
+        "invalid_configuration": {
+            "title": "Konfiguration unvollständig",
+            "description": "In der Konfiguration von Nurture Grass Schedule fehlen erforderliche Angaben. Falls das Problem weiterhin besteht, entferne die Integration und füge sie erneut hinzu."
+        }
+    }
+}
